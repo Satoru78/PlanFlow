@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ad2480ced7e042aa93598191e81a2f1c" Name="Diagram1">
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.Detail" Width="1.5" PointX="0.75" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.DetailOperation" Width="1.5" PointX="3" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.Operation" Width="1.5" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.OperationStatus" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.Worker" Width="1.5" PointX="0.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="dbWorkForEmployeeModel.WorkPlan" Width="1.5" PointX="6" PointY="3.125" IsExpanded="true" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_DetailOperation_Detail" ManuallyRouted="false" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_WorkPlan_Detail" ManuallyRouted="false" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_DetailOperation_Operation" ManuallyRouted="false" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_DetailOperation_OperationStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_DetailOperation_Worker" ManuallyRouted="false" />
+        <AssociationConnector Association="dbWorkForEmployeeModel.FK_WorkPlan_Worker" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
